@@ -15,5 +15,5 @@ RUN pip install --no-cache-dir -r requirements.txt
 COPY . .
 
 #CMD ["python", "combine_code_milestone_frontend_25.01.2025.py"]
-CMD ["streamlit", "run", "combine_code_milestone_frontend_25.01.2025.py", "--server.port=8501", "--server.address=0.0.0.0"]
+CMD ["streamlit", "run", "frontend_goal_planning_26_01_2025.py", "--server.port=8501", "--server.address=0.0.0.0"]
 
